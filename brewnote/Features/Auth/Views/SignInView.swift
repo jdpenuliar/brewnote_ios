@@ -19,7 +19,7 @@ struct SignInView: View {
                 .resizable()
                 .scaledToFit()
                 .frame(width: 100, height: 100)
-                .foregroundStyle(.brown)
+                .foregroundStyle(AppTheme.primaryText)
 
             VStack(spacing: 8) {
                 Text("Brew Note")
@@ -28,7 +28,7 @@ struct SignInView: View {
 
                 Text("Track your coffee journey")
                     .font(.subheadline)
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(AppTheme.secondaryText)
             }
 
             Spacer()
@@ -40,9 +40,9 @@ struct SignInView: View {
                     .font(.headline)
                     .frame(maxWidth: .infinity)
                     .padding()
-                    .background(.brown)
-                    .foregroundStyle(.white)
-                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                    .background(AppTheme.primaryText)
+                    .foregroundStyle(AppTheme.background)
+                    .clipShape(RoundedRectangle(cornerRadius: AppTheme.cardCornerRadius))
             }
             .padding(.horizontal, 32)
             .padding(.bottom, 48)
