@@ -22,10 +22,15 @@ struct MainTabView: View {
                 BeansListView()
             }
 
-            Tab("Profile", systemImage: "person.fill") {
-                ProfileView()
+            Tab("Bean Notes", systemImage: "note.text") {
+                BeanNotesListView()
+            }
+
+            Tab("Vendors", systemImage: "storefront.fill") {
+                VendorsListView()
             }
         }
+        .tint(AppTheme.primaryText)
     }
 }
 
