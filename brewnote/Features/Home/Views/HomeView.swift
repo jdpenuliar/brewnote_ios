@@ -142,8 +142,10 @@ struct HomeView: View {
                 switch completion {
                 case .finished:
                     // Logger placeholder: add success logging here, e.g. Datadog.
+                    print("Finished")
                 case .failure(let error):
                     // Logger placeholder: add error logging here, e.g. Datadog.
+                    print("Error")
                     _ = error
                 }
             },
@@ -166,8 +168,10 @@ struct HomeView: View {
             receiveCompletion: { completion in
                 switch completion {
                 case .finished:
+                    print("finished")
                     // Logger placeholder: add success logging here, e.g. Datadog.
                 case .failure(let error):
+                    print("error")
                     // Logger placeholder: add error logging here, e.g. Datadog.
                     _ = error
                 }
